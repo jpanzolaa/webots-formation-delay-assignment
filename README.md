@@ -6,7 +6,7 @@ Research companion for **Delay assignment and gain scheduling in multi-robot for
 
 ## Review the results without Webots
 
-Use the [versioned source archive](https://github.com/jpanzolaa/webots-formation-delay-assignment/archive/refs/tags/v1.0.0.zip) or clone the release. Python 3.12 is recommended. From the repository root on Linux or macOS run
+Use the [versioned source archive](https://github.com/jpanzolaa/webots-formation-delay-assignment/archive/refs/tags/v1.0.1.zip) or clone the release. Python 3.12 is recommended. From the repository root on Linux or macOS run
 
     python3 -m venv .venv
     . .venv/bin/activate
@@ -55,8 +55,13 @@ Controller calculations in batches are kinematic evaluations. Only the separate 
 
 ## Verificación en español
 
-Descargue la versión v1.0.0 y ejecute las instrucciones de Python anteriores en la carpeta raíz. No necesita Webots para revisar los datos registrados. Las tablas y la comprobación numérica quedan en output y las figuras en español en output/Figuras. Para repetir las simulaciones use una segunda copia, ya que los controladores escriben en las carpetas de datos.
+Descargue la versión v1.0.1 y ejecute las instrucciones de Python anteriores en la carpeta raíz. No necesita Webots para revisar los datos registrados. Las tablas y la comprobación numérica quedan en output y las figuras en español en output/Figuras. Para repetir las simulaciones use una segunda copia, ya que los controladores escriben en las carpetas de datos.
 
 ## Citation and reuse
 
-For review, cite the release tag and commit identifier alongside the manuscript title. This repository contains the computational materials only. Webots and Python dependencies are installed separately. No additional software or dataset licence is granted by this release.
+Version 1.0.1 adds explicit reuse terms and citation metadata. The simulation code and archived results are unchanged from v1.0.0. Use [CITATION.cff](CITATION.cff) for citation details.
+
+* Software and technical documentation — [MIT](LICENSE).
+* Experimental data, tables and figures — [CC BY 4.0](LICENSE-DATA.txt).
+
+See [REUSE.md](REUSE.md) for attribution, scope and Spanish guidance. The Zenodo metadata uses the general open category to describe a package containing separately licensed materials.

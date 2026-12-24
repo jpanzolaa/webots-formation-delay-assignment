@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the specific version used. Software is MIT licensed and experimental data are CC BY 4.0. See REUSE.md."
+type: software
+title: "Delay assignment and gain scheduling in multi-robot formation control with relative position measurements — software and experimental data"
+authors:
+  - family-names: Anzola
+    given-names: John
+version: "1.0.1"
+repository-code: "https://github.com/jpanzolaa/webots-formation-delay-assignment"
+license-url: "https://github.com/jpanzolaa/webots-formation-delay-assignment/blob/v1.0.1/REUSE.md"
+keywords:
+  - Webots
+  - formation control
+  - communication delays
+  - multi-robot systems
+  - reproducibility
