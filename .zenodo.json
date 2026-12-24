@@ -1,9 +1,19 @@
 {
   "title": "Delay assignment and gain scheduling in multi-robot formation control with relative position measurements — software and experimental data",
   "upload_type": "software",
-  "creators": [{"name": "Anzola, John"}],
-  "description": "<p>Reproduction package for a simulation study of multi-robot formation control under heterogeneous communication delays. Includes Webots controllers and worlds, initial states, delay matrices, trial-level records, spectral calculations and scripts for five tables and three figures. Running python reproduce.py checks the archived data without rerunning Webots.</p><p>Separate open licences apply to distinct materials. The original software, worlds and technical documentation use the <a href=\"https://opensource.org/license/mit\">MIT License</a>. Experimental data and original derived tables and figures use <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. See REUSE.md and the two licence files in the archive.</p>",
-  "keywords": ["Webots", "formation control", "communication delays", "multi-robot systems", "reproducibility"],
+  "creators": [
+    {
+      "name": "Anzola, John"
+    }
+  ],
+  "description": "<p>This version adds Supplementary Movie 1 (movie/Movie1.mp4), a silent 187-second visualisation of the paper by John Petearson Anzola Anzola and Alexander Jimenez-Triana. It includes replay scripts and Webots pose records. The earlier code and data archive remains available at https://doi.org/10.5281/zenodo.25614193.</p><p>Reproduction package for a simulation study of multi-robot formation control under heterogeneous communication delays. Includes Webots controllers and worlds, initial states, delay matrices, trial-level records, spectral calculations and scripts for five tables and three figures. Running python reproduce.py checks the archived data without rerunning Webots.</p><p>Separate open licences apply to distinct materials. The original software, worlds and technical documentation use the <a href=\"https://opensource.org/license/mit\">MIT License</a>. Experimental data and original derived tables and figures use <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. See REUSE.md and the two licence files in the archive.</p>",
+  "keywords": [
+    "Webots",
+    "formation control",
+    "communication delays",
+    "multi-robot systems",
+    "reproducibility"
+  ],
   "license": "other-open",
   "access_right": "open"
 }
