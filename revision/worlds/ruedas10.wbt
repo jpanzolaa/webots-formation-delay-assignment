@@ -1,0 +1,390 @@
+#VRML_SIM R2027a utf8
+WorldInfo {
+ basicTimeStep 16
+ randomSeed 23
+ contactProperties [ ContactProperties { material1 "skid" material2 "ground" coulombFriction [ 0.001 ] } ]
+}
+Viewpoint { position 0 0 8 }
+Background { skyColor [ 0.15 0.2 0.25 ] }
+DirectionalLight { direction 0 0 -1 }
+Solid { translation 0 0 -0.025 contactMaterial "ground" children [ Shape { appearance PBRAppearance { baseColor 0.6 0.64 0.68 } geometry Box { size 16 16 0.05 } } ] boundingObject Box { size 16 16 0.05 } }
+
+DEF R0 Robot { supervisor TRUE controller "ruedas"
+ name "R0"
+ translation -1.4650005616444453 -0.1294126399867963 0.0351
+ rotation 0 0 1 0.0
+
+ children [
+    Shape { appearance PBRAppearance { baseColor 0.02 0.48 0.7 } geometry Box { size 0.12 0.09 0.048 } }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 0.057 0 }
+      device [ RotationalMotor { name "left0" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "left0_wheel"
+        translation 0 0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 -0.057 0 }
+      device [ RotationalMotor { name "right0" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "right0_wheel"
+        translation 0 -0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    Solid { name "rear" translation -0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+    Solid { name "front" translation 0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+ ]
+ boundingObject Box { size 0.12 0.09 0.048 }
+ physics Physics { density -1 mass 0.35 }
+}
+
+DEF R1 Robot { supervisor TRUE controller "ruedas"
+ name "R1"
+ translation -1.7956638343686684 -0.6713945061570579 0.0351
+ rotation 0 0 1 0.6283185307179586
+
+ children [
+    Shape { appearance PBRAppearance { baseColor 0.02 0.48 0.7 } geometry Box { size 0.12 0.09 0.048 } }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 0.057 0 }
+      device [ RotationalMotor { name "left1" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "left1_wheel"
+        translation 0 0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 -0.057 0 }
+      device [ RotationalMotor { name "right1" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "right1_wheel"
+        translation 0 -0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    Solid { name "rear" translation -0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+    Solid { name "front" translation 0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+ ]
+ boundingObject Box { size 0.12 0.09 0.048 }
+ physics Physics { density -1 mass 0.35 }
+}
+
+DEF R2 Robot { supervisor TRUE controller "ruedas"
+ name "R2"
+ translation -0.35509034906929615 1.4033507245500714 0.0351
+ rotation 0 0 1 1.2566370614359172
+
+ children [
+    Shape { appearance PBRAppearance { baseColor 0.02 0.48 0.7 } geometry Box { size 0.12 0.09 0.048 } }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 0.057 0 }
+      device [ RotationalMotor { name "left2" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "left2_wheel"
+        translation 0 0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 -0.057 0 }
+      device [ RotationalMotor { name "right2" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "right2_wheel"
+        translation 0 -0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    Solid { name "rear" translation -0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+    Solid { name "front" translation 0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+ ]
+ boundingObject Box { size 0.12 0.09 0.048 }
+ physics Physics { density -1 mass 0.35 }
+}
+
+DEF R3 Robot { supervisor TRUE controller "ruedas"
+ name "R3"
+ translation -1.1224180849272634 -1.2040748820678864 0.0351
+ rotation 0 0 1 1.8849555921538759
+
+ children [
+    Shape { appearance PBRAppearance { baseColor 0.02 0.48 0.7 } geometry Box { size 0.12 0.09 0.048 } }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 0.057 0 }
+      device [ RotationalMotor { name "left3" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "left3_wheel"
+        translation 0 0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 -0.057 0 }
+      device [ RotationalMotor { name "right3" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "right3_wheel"
+        translation 0 -0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    Solid { name "rear" translation -0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+    Solid { name "front" translation 0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+ ]
+ boundingObject Box { size 0.12 0.09 0.048 }
+ physics Physics { density -1 mass 0.35 }
+}
+
+DEF R4 Robot { supervisor TRUE controller "ruedas"
+ name "R4"
+ translation 0.3877087496525531 -0.836274977187848 0.0351
+ rotation 0 0 1 2.5132741228718345
+
+ children [
+    Shape { appearance PBRAppearance { baseColor 0.02 0.48 0.7 } geometry Box { size 0.12 0.09 0.048 } }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 0.057 0 }
+      device [ RotationalMotor { name "left4" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "left4_wheel"
+        translation 0 0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 -0.057 0 }
+      device [ RotationalMotor { name "right4" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "right4_wheel"
+        translation 0 -0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    Solid { name "rear" translation -0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+    Solid { name "front" translation 0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+ ]
+ boundingObject Box { size 0.12 0.09 0.048 }
+ physics Physics { density -1 mass 0.35 }
+}
+
+DEF R5 Robot { supervisor TRUE controller "ruedas"
+ name "R5"
+ translation 0.7273935529196 -1.524163324365813 0.0351
+ rotation 0 0 1 3.141592653589793
+
+ children [
+    Shape { appearance PBRAppearance { baseColor 0.02 0.48 0.7 } geometry Box { size 0.12 0.09 0.048 } }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 0.057 0 }
+      device [ RotationalMotor { name "left5" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "left5_wheel"
+        translation 0 0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 -0.057 0 }
+      device [ RotationalMotor { name "right5" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "right5_wheel"
+        translation 0 -0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    Solid { name "rear" translation -0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+    Solid { name "front" translation 0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+ ]
+ boundingObject Box { size 0.12 0.09 0.048 }
+ physics Physics { density -1 mass 0.35 }
+}
+
+DEF R6 Robot { supervisor TRUE controller "ruedas"
+ name "R6"
+ translation 0.6212887383198618 -0.6798863865278509 0.0351
+ rotation 0 0 1 3.7699111843077517
+
+ children [
+    Shape { appearance PBRAppearance { baseColor 0.02 0.48 0.7 } geometry Box { size 0.12 0.09 0.048 } }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 0.057 0 }
+      device [ RotationalMotor { name "left6" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "left6_wheel"
+        translation 0 0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 -0.057 0 }
+      device [ RotationalMotor { name "right6" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "right6_wheel"
+        translation 0 -0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    Solid { name "rear" translation -0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+    Solid { name "front" translation 0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+ ]
+ boundingObject Box { size 0.12 0.09 0.048 }
+ physics Physics { density -1 mass 0.35 }
+}
+
+DEF R7 Robot { supervisor TRUE controller "ruedas"
+ name "R7"
+ translation -0.8660643878738548 0.9569849911510555 0.0351
+ rotation 0 0 1 4.39822971502571
+
+ children [
+    Shape { appearance PBRAppearance { baseColor 0.02 0.48 0.7 } geometry Box { size 0.12 0.09 0.048 } }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 0.057 0 }
+      device [ RotationalMotor { name "left7" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "left7_wheel"
+        translation 0 0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 -0.057 0 }
+      device [ RotationalMotor { name "right7" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "right7_wheel"
+        translation 0 -0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    Solid { name "rear" translation -0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+    Solid { name "front" translation 0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+ ]
+ boundingObject Box { size 0.12 0.09 0.048 }
+ physics Physics { density -1 mass 0.35 }
+}
+
+DEF R8 Robot { supervisor TRUE controller "ruedas"
+ name "R8"
+ translation 1.553170822668356 1.3390595613654979 0.0351
+ rotation 0 0 1 5.026548245743669
+
+ children [
+    Shape { appearance PBRAppearance { baseColor 0.02 0.48 0.7 } geometry Box { size 0.12 0.09 0.048 } }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 0.057 0 }
+      device [ RotationalMotor { name "left8" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "left8_wheel"
+        translation 0 0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 -0.057 0 }
+      device [ RotationalMotor { name "right8" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "right8_wheel"
+        translation 0 -0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    Solid { name "rear" translation -0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+    Solid { name "front" translation 0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+ ]
+ boundingObject Box { size 0.12 0.09 0.048 }
+ physics Physics { density -1 mass 0.35 }
+}
+
+DEF R9 Robot { supervisor TRUE controller "ruedas"
+ name "R9"
+ translation -0.31345190881184926 -0.9451095683519605 0.0351
+ rotation 0 0 1 5.654866776461628
+
+ children [
+    Shape { appearance PBRAppearance { baseColor 0.02 0.48 0.7 } geometry Box { size 0.12 0.09 0.048 } }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 0.057 0 }
+      device [ RotationalMotor { name "left9" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "left9_wheel"
+        translation 0 0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0 -0.057 0 }
+      device [ RotationalMotor { name "right9" maxVelocity 30 maxTorque 0.25 } ]
+      endPoint Solid { name "right9_wheel"
+        translation 0 -0.057 0
+        rotation 1 0 0 1.570796327
+        children [ Shape { appearance PBRAppearance { baseColor 0.04 0.04 0.05 } geometry Cylinder { radius 0.035 height 0.014 } } ]
+        boundingObject Cylinder { radius 0.035 height 0.014 }
+        physics Physics { density -1 mass 0.035 }
+      }
+    }
+    Solid { name "rear" translation -0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+    Solid { name "front" translation 0.05 0 -0.025 contactMaterial "skid" boundingObject Sphere { radius 0.01 } physics Physics { density -1 mass 0.002 } }
+ ]
+ boundingObject Box { size 0.12 0.09 0.048 }
+ physics Physics { density -1 mass 0.35 }
+}

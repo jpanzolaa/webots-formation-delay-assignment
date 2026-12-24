@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.dll
+*.lib
+*.obj
+*.log
+output/
+*.pdf
+*.docx
+.env

@@ -1,0 +1,46 @@
+#VRML_SIM R2027a utf8
+WorldInfo { basicTimeStep 500 }
+Viewpoint { position 0 0 48 }
+Background { skyColor [ 0.025 0.05 0.1 ] }
+DirectionalLight { direction 0 0 -1 }
+Robot { supervisor TRUE controller "general" }
+DEF G0 Solid { name "G0" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G1 Solid { name "G1" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G2 Solid { name "G2" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G3 Solid { name "G3" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G4 Solid { name "G4" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G5 Solid { name "G5" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G6 Solid { name "G6" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G7 Solid { name "G7" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G8 Solid { name "G8" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G9 Solid { name "G9" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G10 Solid { name "G10" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G11 Solid { name "G11" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G12 Solid { name "G12" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G13 Solid { name "G13" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G14 Solid { name "G14" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G15 Solid { name "G15" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G16 Solid { name "G16" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G17 Solid { name "G17" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G18 Solid { name "G18" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G19 Solid { name "G19" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G20 Solid { name "G20" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G21 Solid { name "G21" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G22 Solid { name "G22" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G23 Solid { name "G23" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G24 Solid { name "G24" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G25 Solid { name "G25" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G26 Solid { name "G26" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G27 Solid { name "G27" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G28 Solid { name "G28" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G29 Solid { name "G29" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G30 Solid { name "G30" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G31 Solid { name "G31" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G32 Solid { name "G32" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G33 Solid { name "G33" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G34 Solid { name "G34" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G35 Solid { name "G35" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G36 Solid { name "G36" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G37 Solid { name "G37" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G38 Solid { name "G38" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
+DEF G39 Solid { name "G39" children [ Shape { appearance PBRAppearance { baseColor 0.0 0.75 0.85 } geometry Sphere { radius 0.13 } } ] }
