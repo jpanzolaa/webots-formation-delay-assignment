@@ -1,0 +1,8 @@
+N,shape,D,layout,policy,settling_s,final_RMS_pct,contact_samples,saturation_pct
+5,Wedge,30,Random,Reference,229.5,0.004957070697894601,0,0.02
+5,Wedge,30,Random,Local statistics,145.5,0.003906606060911925,0,0.0
+5,Wedge,30,Random,Damped predictor,109.5,0.004334678237338017,0,0.013333333333333334
+5,Wedge,30,Grouped,Reference,228.5,0.0053266300119634395,0,0.02
+10,Wedge,30,Random,Reference,Miss,8.694040571039535,11964,0.03
+10,Circle,55,Random,Local statistics,267.0,1.2925237457790071e-08,373,0.0
+10,Rectangle,55,Random,Damped predictor,Miss,9.011758965341745,11688,0.0

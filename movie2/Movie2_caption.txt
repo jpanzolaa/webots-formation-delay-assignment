@@ -1,0 +1,2 @@
+Supplementary Movie 2. Differential-drive robots in Webots.
+Two cameras in Webots R2027a show the team and robot R0 during the first 300 model seconds of each of seven illustrative simulations. The final panel of each trial uses all 1500 model seconds. Formation error is the aligned RMS divided by its initial value. Contact counts are robot samples with a contact above 5 mm, including repeated observations. These additional recordings do not enter the study estimates. Silent, English, 3 min 50 s.

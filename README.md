@@ -4,6 +4,12 @@
 
 Research companion for **Delay assignment and gain scheduling in multi-robot formation control with relative position measurements**. This repository contains simulation sources, Webots worlds, random seeds, delay matrices, trial-level results, spectral calculations and scripts to reconstruct the five tables and three figures in English and Spanish.
 
+## Supplementary Movie 2
+
+[Download the second MP4](https://raw.githubusercontent.com/jpanzolaa/webots-formation-delay-assignment/v1.2.0/movie2/Movie2.mp4) · [Chapters, verification and recapture](movie2/README.md)
+
+Two cameras in Webots show seven illustrative differential-drive runs with synchronised telemetry. These additional simulations are separate from the published analysis dataset.
+
 ## Supplementary Movie 1
 
 [Download the MP4](https://raw.githubusercontent.com/jpanzolaa/webots-formation-delay-assignment/v1.1.0/movie/Movie1.mp4) · [Chapters and reproduction notes](movie/README.md) · [Original study archive](https://doi.org/10.5281/zenodo.25614193)
